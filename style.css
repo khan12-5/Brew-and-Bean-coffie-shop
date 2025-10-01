@@ -1,0 +1,143 @@
+*{
+     font-family: "Roboto", sans-serif;
+     padding: 0px;
+     margin: 0px;
+}
+/* Header */
+header{
+    display: flex;
+    justify-content: space-between;
+}
+header nav ul{
+    display: flex;
+    list-style: none;
+}
+header nav ul li a {
+  color: #333;          
+  text-decoration: none; 
+  margin: 30px;
+  color: #e5e7eb;
+  font-size: 18px;
+}
+.logo-text{
+    font-size: 24px;
+    color: #f9faf8;
+}
+.hero{
+    padding: 25px 80px;
+}
+
+/* Hero section */
+.hero-section{
+    display: flex;
+    justify-content: space-between;
+    padding: 95px 0px;
+    column-gap: 100px;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    row-gap: 15px;
+}
+.hero, footer{
+    background-color: #1f2937;
+}
+.main-heading{
+    font-size: 48px;
+    font-weight: 900;
+    color: #f9faf8;
+}
+.btn{
+    background-color: #3882f6;
+    display: inline-block;
+    padding: 12px 24px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+.btn:hover {
+  background-color: #1f5ed1; 
+  transform: scale(1.05); 
+}
+
+.image{
+    margin-right: 20px;
+}
+/* Information */
+.inform{
+    padding: 100px 50px;
+}
+.information{
+    display: flex;
+    column-gap: 15px;
+}
+.information img{
+    border-radius: 8px;
+}
+.information p{
+    text-align: center;
+}
+.inform-text{
+    text-align: center;
+    padding-bottom: 50px;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+}
+/* Quota Section */
+.quota-section{
+    background-color: #e5e7eb;
+    padding: 120px;
+    text-align: center;
+}
+.quota-section div h3 {
+    margin-left: 550px;
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #8B4513; /* coffee brown */
+}
+.quota-text{
+    font-size: 36px;
+    font-weight: 300;
+    color: #1f2937;
+}
+
+/* Call to Action */
+.call{
+    padding:80px ;
+}
+.to{
+     background-color: #3882f6;
+     display: flex;
+     justify-content: space-between;
+     padding: 60px;
+     border-radius: 10px;
+}
+.action h2{
+    font-size: 24px;
+    color: #f9faf8;
+}
+.action p{
+    font-size: 18px;
+    color: #e5e7eb;
+}
+/* footer */
+footer{
+    padding: 20px;
+    text-align: center;
+    font-size: 18px;
+    color: #e5e7eb;
+}
+.random-text, ul{
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+
+
